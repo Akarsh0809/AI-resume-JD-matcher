@@ -1,0 +1,13 @@
+# API credentials
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Private resume documents
+*.pdf
