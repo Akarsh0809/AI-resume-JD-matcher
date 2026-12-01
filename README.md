@@ -4,6 +4,10 @@
 [![Python CI](https://github.com/Akarsh0809/AI-resume-JD-matcher/actions/workflows/ci.yml/badge.svg)](https://github.com/Akarsh0809/AI-resume-JD-matcher/actions/workflows/ci.yml)
 
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://akarsh-ai-resume-matcher.streamlit.app/)
+
+
+
 A Python-based application that compares a resume with a job 
 description, identifies matching skills and highlights potential 
 skill gaps using AI and semantic search.
