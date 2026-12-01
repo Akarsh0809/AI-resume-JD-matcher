@@ -1,0 +1,41 @@
+
+name: Python CI
+
+# Run tests on pushes and pull requests to main.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    # Use a GitHub-hosted Linux machine.
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      # Download our repository code.
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      # Configure Python and cache dependencies.
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.10"
+          cache: "pip"
+
+      # Install project dependencies.
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      # Execute the automated test suite.
+      - name: Run tests
+        run: python -m pytest tests/ -v
