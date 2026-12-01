@@ -1,6 +1,9 @@
 
 # AI Resume & Job Description Matcher
 
+[![Python CI](https://github.com/Akarsh0809/AI-resume-JD-matcher/actions/workflows/ci.yml/badge.svg)](https://github.com/Akarsh0809/AI-resume-JD-matcher/actions/workflows/ci.yml)
+
+
 A Python-based application that compares a resume with a job 
 description, identifies matching skills and highlights potential 
 skill gaps using AI and semantic search.
